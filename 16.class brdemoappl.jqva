@@ -1,0 +1,15 @@
+class BrDemoAppl
+{
+    public static void main(String args[])
+    {
+        for (int Count = 1; Count <= 100; Count++)
+        {
+            if (Count == 10)
+            {
+                break;
+            }
+            System.out.println("The value of num is : " + Count);
+        }
+        System.out.println("The loop is over");
+    }
+}
