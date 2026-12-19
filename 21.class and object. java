@@ -1,0 +1,15 @@
+class ClassName
+{
+    type instance variable 1;
+    type instance variable 2;
+
+    type methodname1 (parameter list)
+    {
+        body of method1;
+    }
+
+    type methodname2 (parameter list)
+    {
+        body of method2;
+    }
+}
