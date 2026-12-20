@@ -1,0 +1,16 @@
+public class Test {
+    int a;
+
+    public static void main(String[] args) {
+        Test obj = new Test();
+        obj.a = 10;
+        System.out.println(obj.a);
+        obj = null;
+        System.gc();
+        System.out.println("End of garbage collection");
+    }
+
+    protected void finalize() {
+        System.out.println("finalize method called");
+    }
+}
