@@ -1,0 +1,19 @@
+// Topic: Method Overloading (By changing number of arguments)
+
+class Calculate {
+    void sum(int a, int b) {
+        System.out.println(a + b);
+    }
+
+    void sum(int a, int b, int c) {
+        System.out.println(a + b + c);
+    }
+}
+
+class CalDemo {
+    public static void main(String args[]) {
+        Calculate c = new Calculate();
+        c.sum(10, 20, 10);
+        c.sum(20, 20);
+    }
+}
