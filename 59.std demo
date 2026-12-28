@@ -1,0 +1,24 @@
+import java.io.*;
+
+public class STDemo {
+    public static void main(String args[]) throws IOException {
+        FileReader freader = new FileReader("AllContent.txt");
+        StreamTokenizer st = new StreamTokenizer(freader);
+        
+        double sum = 0;
+        int numWords = 0;
+        
+        while (st.nextToken() != StreamTokenizer.TT_EOF) {
+            if (st.ttype == StreamTokenizer.TT_NUMBER) {
+                sum += st.nval;
+            } else if (st.ttype == StreamTokenizer.TT_WORD) {
+                numWords++;
+            }
+        }
+        
+        System.out.println("Sum of total number in the file: " + sum);
+        System.out.println("Total words (doesn't include numbers) in the file: " + numWords);
+        
+        freader.close();
+    }
+}
